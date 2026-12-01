@@ -190,6 +190,7 @@ documents close each chapter.
 - `Volume 2/Chapter 06 - Signals` (14 lessons, 2 projects)
 - `Volume 2/Chapter 07 - File Systems` (10 lessons, 2 projects)
 - `Volume 2/Chapter 08 - Virtual Memory` (8 lessons, 2 projects)
+- `Volume 2/Chapter 09 - Memory-Mapped Files` (6 lessons, 2 projects)
 - `Volume 2/Chapter 10 - Threads` (8 lessons, 2 projects)
 - `Volume 2/Chapter 11 - Synchronization` (12 lessons, 2 projects)
 <!-- published-chapters:end -->
@@ -274,7 +275,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 </details>
 
 <details>
-<summary><b>Volume 2: Operating Systems</b> (16 chapters, 10 of 16 chapters published)</summary>
+<summary><b>Volume 2: Operating Systems</b> (16 chapters, 11 of 16 chapters published)</summary>
 
 - **Chapter 1: Processes** (published)
   - Lessons: 1.1 Process Basics; 1.2 PIDs; 1.3 Process Trees; 1.4 Process States; 1.5 Monitoring Processes; 1.6 Attaching a Debugger and Reading Core Dumps
@@ -300,7 +301,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 - **Chapter 8: Virtual Memory** (published)
   - Lessons: 8.1 Address Spaces; 8.2 Pages and Page Faults; 8.3 Reserving and Committing Memory; 8.4 Memory Protection
   - Project: Memory Map Viewer
-- **Chapter 9: Memory-Mapped Files** (planned)
+- **Chapter 9: Memory-Mapped Files** (published)
   - Lessons: 9.1 Mapping a File; 9.2 Writing Through a Mapping; 9.3 Private Mappings and Copy-on-Write
   - Project: Mapped Record Store
 - **Chapter 10: Threads** (published)
