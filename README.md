@@ -191,6 +191,7 @@ documents close each chapter.
 - `Volume 2/Chapter 07 - File Systems` (10 lessons, 2 projects)
 - `Volume 2/Chapter 08 - Virtual Memory` (8 lessons, 2 projects)
 - `Volume 2/Chapter 10 - Threads` (8 lessons, 2 projects)
+- `Volume 2/Chapter 11 - Synchronization` (12 lessons, 2 projects)
 <!-- published-chapters:end -->
 
 ## The whole course at a glance
@@ -273,7 +274,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 </details>
 
 <details>
-<summary><b>Volume 2: Operating Systems</b> (16 chapters, 9 of 16 chapters published)</summary>
+<summary><b>Volume 2: Operating Systems</b> (16 chapters, 10 of 16 chapters published)</summary>
 
 - **Chapter 1: Processes** (published)
   - Lessons: 1.1 Process Basics; 1.2 PIDs; 1.3 Process Trees; 1.4 Process States; 1.5 Monitoring Processes; 1.6 Attaching a Debugger and Reading Core Dumps
@@ -305,7 +306,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 - **Chapter 10: Threads** (published)
   - Lessons: 10.1 Thread Creation; 10.2 Thread Lifecycle; 10.3 Thread Communication; 10.4 Scheduling and Priorities
   - Project: Multi-Threaded Log Parser
-- **Chapter 11: Synchronization** (planned)
+- **Chapter 11: Synchronization** (published)
   - Lessons: 11.1 Mutexes; 11.2 RW Locks; 11.3 Condition Variables; 11.4 Thread Safety; 11.5 Deadlock; 11.6 Atomics and Memory Ordering
   - Project: Thread Pool
 - **Chapter 12: Semaphores** (planned)
