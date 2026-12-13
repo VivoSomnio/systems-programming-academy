@@ -194,6 +194,7 @@ documents close each chapter.
 - `Volume 2/Chapter 10 - Threads` (8 lessons, 2 projects)
 - `Volume 2/Chapter 11 - Synchronization` (12 lessons, 2 projects)
 - `Volume 2/Chapter 12 - Semaphores` (6 lessons, 2 projects)
+- `Volume 2/Chapter 13 - Services and Daemons` (12 lessons, 2 projects)
 <!-- published-chapters:end -->
 
 ## The whole course at a glance
@@ -276,7 +277,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 </details>
 
 <details>
-<summary><b>Volume 2: Operating Systems</b> (16 chapters, 12 of 16 chapters published)</summary>
+<summary><b>Volume 2: Operating Systems</b> (16 chapters, 13 of 16 chapters published)</summary>
 
 - **Chapter 1: Processes** (published)
   - Lessons: 1.1 Process Basics; 1.2 PIDs; 1.3 Process Trees; 1.4 Process States; 1.5 Monitoring Processes; 1.6 Attaching a Debugger and Reading Core Dumps
@@ -314,7 +315,7 @@ The whole course is 8 volumes, 126 chapters and 989 lessons, plus a project at t
 - **Chapter 12: Semaphores** (published)
   - Lessons: 12.1 Semaphore Basics; 12.2 Producer Consumer; 12.3 Resource Locking
   - Project: Resource Pool
-- **Chapter 13: Services and Daemons** (planned)
+- **Chapter 13: Services and Daemons** (published)
   - Lessons: 13.1 What a Service Is; 13.2 Writing a Windows Service; 13.3 systemd Units; 13.4 Service Logs; 13.5 Restart Policies and Recovery; 13.6 Scheduled Tasks
   - Project: Installed Signal-Aware Service
 - **Chapter 14: Process Isolation and Containers** (planned)
